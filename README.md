@@ -1,5 +1,7 @@
 # Beehive-Analysis
 
+**[Open in the browser](https://zack7891.github.io/demos/beehive/)**
+
 Correlation and regression analysis of 2017 beehive sensor readings (flow, humidity, temperature, weight).
 
 ## What's here
